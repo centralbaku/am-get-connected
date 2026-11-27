@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Natig Jafarov — Managing Shareholder</title>
+  <meta name="description" content="Natig Jafarov — Managing Shareholder at Alliance Logistics, Alliance Multimodal, and PPT Georgia." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+
+  <style>
+    :root {
+      --bg: #f7f8f8;
+      --text: #11181c;
+      --text-soft: #4b5563;
+      --text-muted: #6b7280;
+      --card: rgba(255, 255, 255, 0.72);
+      --card-hover: #ffffff;
+      --border: #e7eaee;
+      --border-hover: #d8dde4;
+      --accent: #1d2939;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 0% 35%, #fce2d7 0, transparent 35%),
+        radial-gradient(circle at 100% 75%, #e7f6f2 0, transparent 30%),
+        var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 32px 20px 28px;
+      text-align: center;
+    }
+
+    /* Header 1: Round Circle Profile Image */
+    .avatar-wrap {
+      margin: 0 auto 18px;
+      width: 128px;
+      height: 128px;
+      border-radius: 50%;
+      padding: 4px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 25px rgba(16, 24, 40, 0.08);
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 18%;
+      display: block;
+    }
+
+    /* Header 2: Name */
+    .name {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    /* Header 3: Role */
+    .role {
+      margin: 6px 0 0;
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--text-soft);
+      line-height: 1.4;
+    }
+
+    /* Header 4: Companies */
+    .companies {
+      margin: 10px 0 0;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.5;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 6px 8px;
+    }
+
+    .companies .sep {
+      color: #cbd5e1;
+      font-weight: 400;
+    }
+
+    /* QR Code Box */
+    .qr-box {
+      margin: 22px auto 0;
+      width: 260px;
+      max-width: 100%;
+      padding: 16px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 20px rgba(16, 24, 40, 0.06);
+    }
+
+    .qr-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    /* Primary Save Contact Action */
+    .save-btn,
+    .linkedin-btn {
+      margin-top: 16px;
+      width: 100%;
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 14px 18px;
+      font-size: 16px;
+      font-weight: 600;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+    }
+
+    .linkedin-btn {
+      margin-top: 12px;
+      background: #0a66c2;
+      border-color: #0a66c2;
+    }
+
+    .save-btn:hover,
+    .linkedin-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(16, 24, 40, 0.15);
+      opacity: 0.95;
+    }
+
+    /* Contact Cards List */
+    .links {
+      display: grid;
+      gap: 12px;
+      margin: 18px 0 24px;
+      text-align: left;
+    }
+
+    .card-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--card);
+      backdrop-filter: blur(8px);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--text);
+      gap: 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    a.card-item:hover {
+      background: var(--card-hover);
+      border-color: var(--border-hover);
+      box-shadow: 0 8px 20px rgba(16, 24, 40, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .item-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #f1f5f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--text);
+    }
+
+    .icon-box svg {
+      width: 19px;
+      height: 19px;
+      display: block;
+    }
+
+    .item-content {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .item-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .item-value {
+      display: block;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.35;
+      word-break: break-word;
+    }
+
+    .web-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 8px;
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .web-links a {
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(17, 24, 28, 0.25);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .web-links a:hover {
+      border-color: var(--text);
+    }
+
+    .web-links .sep {
+      color: #cbd5e1;
+      font-weight: 400;
+    }
+
+    .arrow {
+      color: var(--text-muted);
+      font-size: 16px;
+      flex-shrink: 0;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    a.card-item:hover .arrow {
+      color: var(--text);
+      transform: translate(2px, -2px);
+    }
+
+    footer {
+      margin-top: 24px;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    @media (min-width: 480px) {
+      .wrap {
+        padding: 44px 24px 36px;
+      }
+      .avatar-wrap {
+        width: 140px;
+        height: 140px;
+      }
+      .name {
+        font-size: 32px;
+      }
+      .role {
+        font-size: 17px;
+      }
+      .companies {
+        font-size: 14.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <!-- Header 1: Round circle image -->
+    <div class="avatar-wrap">
+      <img
+        class="avatar"
+        src="natig-jafarov.jpg"
+        alt="Natig Jafarov"
+        fetchpriority="high"
+        width="140"
+        height="140"
+      />
+    </div>
+
+    <!-- Header 2: Natig Jafarov -->
+    <h1 class="name">Natig Jafarov</h1>
+
+    <!-- Header 3: Managing Shareholder -->
+    <h2 class="role">Managing Shareholder</h2>
+
+    <!-- Header 4: Companies -->
+    <h3 class="companies">
+      <span>Alliance Logistics</span>
+      <span class="sep" aria-hidden="true">|</span>
+      <span>Alliance Multimodal</span>
+      <span class="sep" aria-hidden="true">|</span>
+      <span>PPT Georgia</span>
+    </h3>
+
+    <div class="qr-box">
+      <img src="qr-code.png" alt="Natig Jafarov Contact QR Code" width="144" height="144" />
+    </div>
+
+    <button type="button" class="save-btn" onclick="downloadVCard()">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <line x1="19" y1="8" x2="19" y2="14" />
+        <line x1="22" y1="11" x2="16" y2="11" />
+      </svg>
+      Add to Contacts
+    </button>
+
+    <a class="linkedin-btn" href="https://www.linkedin.com/in/natig-jafarov-59aab438/" target="_blank" rel="noreferrer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M16.4557 8.9469C14.9114 8.9469 13.4304 9.56343 12.3384 10.6608C11.2464 11.7583 10.6329 13.2467 10.6329 14.7987V21.7699H13.3671V14.7987C13.3671 13.9754 13.6925 13.1859 14.2717 12.6038C14.8509 12.0217 15.6365 11.6947 16.4557 11.6947C17.2748 11.6947 18.0604 12.0217 18.6397 12.6038C19.2189 13.1859 19.5443 13.9754 19.5443 14.7987V21.7699H22.2785V14.7987C22.2785 13.2467 21.665 11.7583 20.573 10.6608C19.481 9.56343 18 8.9469 16.4557 8.9469ZM16.4557 7.21681C14.4548 7.21681 12.5359 8.01562 11.1211 9.43749C9.70624 10.8594 8.91139 12.7878 8.91139 14.7987V22.635C8.91139 23.1127 9.29677 23.5 9.77215 23.5H14.2278C14.7032 23.5 15.0886 23.1127 15.0886 22.635V14.7987C15.0886 14.4343 15.2326 14.0848 15.489 13.8272C15.7454 13.5695 16.0931 13.4248 16.4557 13.4248C16.8183 13.4248 17.166 13.5695 17.4224 13.8272C17.6788 14.0848 17.8228 14.4343 17.8228 14.7987V22.635C17.8228 23.1127 18.2082 23.5 18.6835 23.5H23.1392C23.6146 23.5 24 23.1127 24 22.635V14.7987C24 12.7878 23.2052 10.8594 21.7903 9.43749C20.3755 8.01562 18.4566 7.21681 16.4557 7.21681Z" />
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M0 9.20133C0 8.72358 0.385375 8.33628 0.86076 8.33628H5.31646C5.79184 8.33628 6.17722 8.72358 6.17722 9.20133V22.635C6.17722 23.1127 5.79184 23.5 5.31646 23.5H0.86076C0.385375 23.5 0 23.1127 0 22.635V9.20133ZM1.72152 10.0664V21.7699H4.4557V10.0664H1.72152Z" />
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M3.08861 2.23009C2.33359 2.23009 1.72152 2.8452 1.72152 3.60398C1.72152 4.36276 2.33359 4.97788 3.08861 4.97788C3.84363 4.97788 4.4557 4.36276 4.4557 3.60398C4.4557 2.8452 3.84363 2.23009 3.08861 2.23009ZM0 3.60398C0 1.8897 1.38282 0.5 3.08861 0.5C4.7944 0.5 6.17722 1.8897 6.17722 3.60398C6.17722 5.31826 4.7944 6.70796 3.08861 6.70796C1.38282 6.70796 0 5.31826 0 3.60398Z" />
+      </svg>
+      Get connected
+    </a>
+
+    <section class="links" aria-label="Contact Details">
+
+      <!-- Mobile -->
+      <a class="card-item" href="tel:+994502185654">
+        <span class="item-left">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+              <line x1="12" y1="18" x2="12.01" y2="18" />
+            </svg>
+          </span>
+          <span class="item-content">
+            <span class="item-label">Mobile</span>
+            <span class="item-value">+994 50 218 56 54</span>
+          </span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <!-- Phone (Work) -->
+      <a class="card-item" href="tel:+994125991166">
+        <span class="item-left">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </span>
+          <span class="item-content">
+            <span class="item-label">Phone (Work)</span>
+            <span class="item-value">+994 12 599 11 66</span>
+          </span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <!-- Email -->
+      <a class="card-item" href="mailto:n.jafarov@alliance.net">
+        <span class="item-left">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </span>
+          <span class="item-content">
+            <span class="item-label">Email</span>
+            <span class="item-value">n.jafarov@alliance.net</span>
+          </span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <!-- Websites -->
+      <div class="card-item">
+        <span class="item-left">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+          </span>
+          <span class="item-content">
+            <span class="item-label">Websites</span>
+            <div class="web-links">
+              <a href="https://www.alliance.net" target="_blank" rel="noreferrer">www.alliance.net</a>
+              <span class="sep" aria-hidden="true">|</span>
+              <a href="https://www.alliancemultimodal.com" target="_blank" rel="noreferrer">www.alliancemultimodal.com</a>
+              <span class="sep" aria-hidden="true">|</span>
+              <a href="https://www.ppt.ge" target="_blank" rel="noreferrer">www.ppt.ge</a>
+            </div>
+          </span>
+        </span>
+      </div>
+
+      <!-- Address -->
+      <a class="card-item" href="https://maps.google.com/?q=Port+Baku+15th+floor,+153+Neftchiler+ave.,+Baku,+Azerbaijan" target="_blank" rel="noreferrer">
+        <span class="item-left">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </span>
+          <span class="item-content">
+            <span class="item-label">Address</span>
+            <span class="item-value">Port Baku 15th floor, 153 Neftchiler ave.<br />Baku, Azerbaijan</span>
+          </span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <footer>Made with love by Alliance Design Team</footer>
+  </main>
+
+  <script>
+    function downloadVCard() {
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'N:Jafarov;Natig;;;',
+        'FN:Natig Jafarov',
+        'TITLE:Managing Shareholder',
+        'ORG:Alliance Logistics | Alliance Multimodal | PPT Georgia',
+        'TEL;TYPE=WORK,VOICE:+994125991166',
+        'TEL;TYPE=CELL,VOICE:+994502185654',
+        'EMAIL;TYPE=WORK:n.jafarov@alliance.net',
+        'URL:https://www.linkedin.com/in/natig-jafarov-59aab438/',
+        'URL:https://www.alliance.net',
+        'URL:https://www.alliancemultimodal.com',
+        'URL:https://www.ppt.ge',
+        'ADR;TYPE=WORK:;;Port Baku 15th floor, 153 Neftchiler ave.;Baku;;;Azerbaijan',
+        'END:VCARD'
+      ].join('\r\n');
+
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Natig-Jafarov.vcf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alliance Logistics & Alliance Multimodal</title>
+  <meta name="description" content="Rail freight and multimodal logistics profile page for direct contact, quotes, and company links." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <style>
+    :root {
+      --bg: #f7f8f8;
+      --text: #11181c;
+      --text-soft: #4b5563;
+      --card: #ffffff;
+      --border: #e7eaee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at 0% 50%, #fce2d7 0, transparent 30%), radial-gradient(circle at 100% 80%, #e7f6f2 0, transparent 25%), var(--bg);
+    }
+    .wrap {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 24px;
+      text-align: center;
+    }
+    .logo-top {
+      height: 80px;
+      width: auto;
+      margin-top: 24px;
+    }
+    .subtitle {
+      margin: 10px 0 0;
+      font-size: 20px;
+      color: var(--text-soft);
+      font-weight: 500;
+    }
+    .title {
+      margin: 10px 0 0;
+      font-size: 42px;
+      font-weight: 500;
+      line-height: 1.25;
+    }
+    .social {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin: 18px 0 22px;
+    }
+    .social a {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid transparent;
+      transition: transform .2s ease, background .2s ease, border-color .2s ease;
+    }
+    .social a:hover {
+      border-color: var(--border);
+      background: rgba(255,255,255,0.9);
+      transform: translateY(-2px);
+    }
+    .social-icon {
+      width: 18px;
+      height: 18px;
+      display: block;
+    }
+    .company-logo {
+      height: 80px;
+      width: auto;
+      margin: 16px auto 8px;
+      display: block;
+    }
+    .links {
+      display: grid;
+      gap: 14px;
+      margin: 16px 0 24px;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: rgba(255,255,255,0.65);
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 17px;
+      font-weight: 600;
+      text-align: left;
+      gap: 12px;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease;
+    }
+    .btn:hover {
+      background: #fff;
+      border-color: #d8dde4;
+      box-shadow: 0 8px 20px rgba(16, 24, 40, 0.08);
+      transform: translateY(-2px);
+    }
+    .btn-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .icon {
+      width: 22px;
+      height: 22px;
+      display: block;
+    }
+    .arrow {
+      transition: transform .2s ease;
+    }
+    .btn:hover .arrow {
+      transform: translate(2px, -2px);
+    }
+    footer {
+      margin-top: 22px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+    dialog {
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      max-width: 340px;
+      width: calc(100% - 32px);
+      background: #fff;
+      color: var(--text);
+      box-shadow: 0 20px 40px rgba(16, 24, 40, 0.16);
+      text-align: center;
+    }
+    dialog::backdrop {
+      background-color: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(2px);
+    }
+    .qr-img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      display: block;
+      margin-bottom: 12px;
+    }
+    .dialog-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .dialog-btn {
+      flex: 1;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: inherit;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .dialog-btn:hover {
+      background: #eef1f4;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a href="https://alliance.net/" target="_blank" rel="noreferrer">
+      <img class="logo-top" src="title.svg" alt="Alliance Logistics" />
+    </a>
+
+    <div class="social">
+      <a href="https://www.instagram.com/alliancelogisticsllc/" target="_blank" rel="noreferrer" aria-label="Instagram"><img class="social-icon" src="insta.svg" alt="" /></a>
+      <a href="https://www.linkedin.com/company/alliancelogistics" target="_blank" rel="noreferrer" aria-label="LinkedIn"><img class="social-icon" src="linkedin.svg" alt="" /></a>
+      <a href="https://www.facebook.com/profile.php?id=61567912557665" target="_blank" rel="noreferrer" aria-label="Facebook"><img class="social-icon" src="facebook.svg" alt="" /></a>
+    </div>
+
+    <section class="links">
+      <a class="btn" href="https://wa.me/994512157070" target="_blank" rel="noreferrer">
+        <span class="btn-left"><img class="icon" src="whatsapp.svg" alt="" />Get quote on WhatsApp</span><span class="arrow">↗</span>
+      </a>
+      <a class="btn" href="https://wa.me/994512157070?text=Alliance%20Logistics%20contact%20details%3A%0A%2B994%2051%20215%2070%2070%0A%2B994%2012%20599%2011%2039%0Ainfo%40alliance.net" target="_blank" rel="noreferrer">
+        <span class="btn-left"><img class="icon" src="qr.svg" alt="" />Add to contacts</span><span class="arrow">↗</span>
+      </a>
+      <a class="btn" href="https://alliance.net/" target="_blank" rel="noreferrer">
+        <span class="btn-left"><img class="icon" src="web.svg" alt="" />Visit website</span><span class="arrow">↗</span>
+      </a>
+      <a class="btn" href="mailto:info@alliance.net">
+        <span class="btn-left"><img class="icon" src="mail.svg" alt="" />Send an email</span><span class="arrow">↗</span>
+      </a>
+    </section>
+
+    <a href="https://alliance.net/" target="_blank" rel="noreferrer">
+      <img class="company-logo" src="title.svg" alt="Alliance Logistics" />
+    </a>
+
+    <div class="social">
+      <a href="https://www.instagram.com/alliancelogisticsllc/" target="_blank" rel="noreferrer" aria-label="Instagram"><img class="social-icon" src="insta.svg" alt="" /></a>
+      <a href="https://www.linkedin.com/company/alliancelogistics" target="_blank" rel="noreferrer" aria-label="LinkedIn"><img class="social-icon" src="linkedin.svg" alt="" /></a>
+      <a href="https://www.facebook.com/profile.php?id=61567912557665" target="_blank" rel="noreferrer" aria-label="Facebook"><img class="social-icon" src="facebook.svg" alt="" /></a>
+    </div>
+
+    <section class="links">
+      <a class="btn" href="https://wa.me/994512157070" target="_blank" rel="noreferrer">
+        <span class="btn-left"><img class="icon" src="whatsapp.svg" alt="" />Get quote on WhatsApp</span><span class="arrow">↗</span>
+      </a>
+      <a class="btn" href="https://wa.me/994512157070?text=Alliance%20Logistics%20contact%20details%3A%0A%2B994%2051%20215%2070%2070%0A%2B994%2012%20599%2011%2039%0Ainfo%40alliance.net" target="_blank" rel="noreferrer">
+        <span class="btn-left"><img class="icon" src="qr.svg" alt="" />Add to contacts</span><span class="arrow">↗</span>
+      </a>
+      <a class="btn" href="https://alliance.net/" target="_blank" rel="noreferrer">
+        <span class="btn-left"><img class="icon" src="web.svg" alt="" />Visit website</span><span class="arrow">↗</span>
+      </a>
+      <a class="btn" href="mailto:info@alliance.net">
+        <span class="btn-left"><img class="icon" src="mail.svg" alt="" />Send an email</span><span class="arrow">↗</span>
+      </a>
+    </section>
+
+    <a href="https://alliancemultimodal.com/" target="_blank" rel="noreferrer">
+      <img class="company-logo" src="alliance-multimodal-banner.svg" alt="Alliance Multimodal" />
+    </a>
+
+    
+
+    <div class="social">
+      <a href="https://www.instagram.com/alliance_multimodal/" target="_blank" rel="noreferrer" aria-label="Instagram"><img class="social-icon" src="insta.svg" alt="" /></a>
+      <a href="https://www.linkedin.com/company/alliance-multimodal/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><img class="social-icon" src="linkedin.svg" alt="" /></a>
+      <a href="https://www.facebook.com/alliance.multimodal/" target="_blank" rel="noreferrer" aria-label="Facebook"><img class="social-icon" src="facebook.svg" alt="" /></a>
+    </div>
+
+    <section class="links">
+      <a class="btn" href="https://wa.me/994102523030" target="_blank" rel="noreferrer">
+        <span class="btn-left"><img class="icon" src="whatsapp.svg" alt="" />Get quote on WhatsApp</span><span class="arrow">↗</span>
+      </a>
+      <button type="button" class="btn" onclick="document.getElementById('wechatDialog').showModal()" style="width: 100%; font-family: inherit; cursor: pointer;">
+        <span class="btn-left"><img class="icon" src="wechat.svg" alt="" /><span class="wechat-label">WeChat: wxid_t2fdawxjlnyn22</span></span><span class="arrow">↗</span>
+      </button>
+      <a class="btn" href="https://wa.me/994102523030?text=Alliance%20Multimodal%20contact%20details%3A%0A%2B994%2010%20252%2030%2030%0A%2B994%2012%20599%2011%2066%0AWeChat%3A%20wxid_t2fdawxjlnyn22%0Asales%40alliancemultimodal.com" target="_blank" rel="noreferrer">
+        <span class="btn-left"><img class="icon" src="qr.svg" alt="" />Add contacts</span><span class="arrow">↗</span>
+      </a>
+      <a class="btn" href="https://alliancemultimodal.com/" target="_blank" rel="noreferrer">
+        <span class="btn-left"><img class="icon" src="web.svg" alt="" />Visit website</span><span class="arrow">↗</span>
+      </a>
+      <a class="btn" href="mailto:sales@alliancemultimodal.com">
+        <span class="btn-left"><img class="icon" src="mail.svg" alt="" />Send an email</span><span class="arrow">↗</span>
+      </a>
+    </section>
+
+    <dialog id="wechatDialog" closedby="any" aria-label="WeChat QR Code">
+      <img class="qr-img" src="wechat-qr.png" alt="WeChat QR code (wxid_t2fdawxjlnyn22)" />
+      <div class="dialog-actions">
+        <button type="button" class="dialog-btn" onclick="copyWeChat(this)">Copy ID</button>
+        <form method="dialog" style="flex: 1; display: flex;">
+          <button type="submit" class="dialog-btn">Close</button>
+        </form>
+      </div>
+    </dialog>
+
+    <footer>Made with love by Alliance Design Team</footer>
+  </main>
+  <script>
+    const dialog = document.getElementById('wechatDialog');
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      dialog.addEventListener('click', (event) => {
+        if (event.target !== dialog) return;
+        const rect = dialog.getBoundingClientRect();
+        const isDialogContent = (
+          rect.top <= event.clientY &&
+          event.clientY <= rect.top + rect.height &&
+          rect.left <= event.clientX &&
+          event.clientX <= rect.left + rect.width
+        );
+        if (isDialogContent) return;
+        dialog.close();
+      });
+    }
+
+    function copyWeChat(btn) {
+      const id = 'wxid_t2fdawxjlnyn22';
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(id);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = id;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      btn.textContent = 'Copied ✓';
+      clearTimeout(btn._timer);
+      btn._timer = setTimeout(() => {
+        btn.textContent = 'Copy ID';
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
